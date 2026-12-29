@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101418"/>
+      <stop offset="1" stop-color="#1c2430"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g stroke="#f59e0b" stroke-opacity="0.1">
+    <path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/>
+    <path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/>
+  </g>
+  <g>
+    <rect x="1240" y="200" width="80" height="80" rx="16" fill="none" stroke="url(#acc)" stroke-width="8"/>
+    <path d="M1268 240 L1292 264 L1352 204" fill="none" stroke="url(#acc)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1240" y="320" width="80" height="80" rx="16" fill="none" stroke="url(#acc)" stroke-width="8" stroke-opacity="0.6"/>
+    <path d="M1268 360 L1292 384 L1352 324" fill="none" stroke="url(#acc)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.6"/>
+    <rect x="1240" y="440" width="80" height="80" rx="16" fill="none" stroke="url(#acc)" stroke-width="8" stroke-opacity="0.3"/>
+  </g>
+  <rect x="120" y="400" width="180" height="8" rx="4" fill="url(#acc)"/>
+  <text x="120" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="100" font-weight="800" fill="#e6edf3">Habit Tracker</text>
+  <text x="120" y="650" font-family="Segoe UI, Arial, sans-serif" font-size="36" fill="#8b949e">Productivity &amp; personal habit management</text>
+</svg>

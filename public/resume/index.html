@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adarsh Kumar — Resume | ML Engineer & AI Developer</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: #1a1a1a;
+        background: #e8e4de;
+        line-height: 1.5;
+      }
+      .page {
+        max-width: 800px;
+        margin: 32px auto;
+        background: #fff;
+        padding: 48px 56px;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+      }
+      header {
+        border-bottom: 3px solid #2563eb;
+        padding-bottom: 20px;
+        margin-bottom: 24px;
+      }
+      h1 {
+        font-size: 32px;
+        letter-spacing: 0.5px;
+      }
+      .role {
+        font-size: 17px;
+        font-weight: 700;
+        color: #2563eb;
+        margin-top: 4px;
+      }
+      .contact {
+        font-size: 13px;
+        color: #444;
+        margin-top: 10px;
+      }
+      .contact a {
+        color: #2563eb;
+        text-decoration: none;
+      }
+      h2 {
+        font-size: 15px;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        color: #2563eb;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 4px;
+        margin: 24px 0 12px;
+      }
+      p.summary {
+        font-size: 14px;
+      }
+      .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px 24px;
+        font-size: 13.5px;
+      }
+      .skills-grid strong {
+        color: #333;
+      }
+      .item {
+        margin-bottom: 14px;
+      }
+      .item-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+      }
+      .item-title {
+        font-weight: 700;
+        font-size: 14.5px;
+      }
+      .item-org {
+        color: #2563eb;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .item-period {
+        font-size: 12.5px;
+        color: #666;
+        white-space: nowrap;
+      }
+      ul {
+        margin: 4px 0 0 18px;
+        font-size: 13.5px;
+      }
+      li {
+        margin-bottom: 2px;
+      }
+      .cert a {
+        color: #2563eb;
+        font-size: 12px;
+      }
+      .two-col {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        margin: 0 auto 24px;
+        max-width: 800px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 28px;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: 700;
+        text-decoration: none;
+        cursor: pointer;
+        border: none;
+      }
+      .btn-primary {
+        background: #2563eb;
+        color: #fff;
+      }
+      .btn-secondary {
+        background: transparent;
+        color: #2563eb;
+        border: 2px solid #2563eb;
+      }
+      @media print {
+        body {
+          background: #fff;
+        }
+        .page {
+          margin: 0;
+          box-shadow: none;
+          max-width: none;
+          padding: 32px 40px;
+        }
+        .actions {
+          display: none;
+        }
+      }
+      @media (max-width: 640px) {
+        .page {
+          padding: 32px 24px;
+          margin: 16px;
+        }
+        .skills-grid,
+        .two-col {
+          grid-template-columns: 1fr;
+        }
+        .item-head {
+          flex-direction: column;
+          gap: 2px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="actions">
+      <a class="btn btn-primary" href="/resume/resume.pdf" download="Adarsh-Kumar-Resume.pdf"
+        >⬇ Download Resume (PDF)</a
+      >
+      <button class="btn btn-secondary" onclick="window.print()">Print</button>
+    </div>
+    <div class="page">
+      <header>
+        <h1>Adarsh Kumar</h1>
+        <div class="role">ML Engineer | AI Developer | Full-Stack Builder</div>
+        <div class="contact">
+          Jaipur, Rajasthan, India &nbsp;·&nbsp; +91 79705 66299 &nbsp;·&nbsp;
+          <a href="mailto:exohumanos@gmail.com">exohumanos@gmail.com</a><br />
+          <a href="https://github.com/adarsh3344kumar">github.com/adarsh3344kumar</a> &nbsp;·&nbsp;
+          <a href="https://www.linkedin.com/in/adarsh-kumar-bb7552314">linkedin.com/in/adarsh-kumar-bb7552314</a> &nbsp;·&nbsp;
+          <a href="https://www.instagram.com/adarsh.build911">instagram.com/adarsh.build911</a>
+        </div>
+      </header>
+
+      <h2>Summary</h2>
+      <p class="summary">
+        Computer Software Engineering student at Vivekanand Global University, graduating in 2029. I use
+        Python and Scikit-learn for machine-learning projects and have worked on web applications, backend
+        APIs and AI-agent workflows. My internship experience includes AI and full-stack
+        development. I also lead EXO-HUMANOS, an early-stage initiative exploring AI and human-assistive
+        technology. I am looking for an internship where I can contribute to a development team,
+        strengthen my engineering skills and learn from production work.
+      </p>
+
+      <h2>Experience</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Founder &amp; CEO — <span class="item-org">EXO-HUMANOS</span></span>
+          <span class="item-period">August 2026 – Present</span>
+        </div>
+        <ul>
+          <li>Leading an early-stage initiative exploring AI, robotics and human-assistive technology.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Artificial Intelligence Intern — <span class="item-org">Codec Technologies</span></span>
+          <span class="item-period">June 2026 – November 2026</span>
+        </div>
+        <ul>
+          <li>AI-focused internship activities and project-based learning.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Full-Stack Development Intern — <span class="item-org">Codec Technologies</span></span>
+          <span class="item-period">June 2026 – July 2026</span>
+        </div>
+        <ul>
+          <li>Responsive interfaces and application workflows using JavaScript, React, Node.js, Express, REST APIs and MongoDB.</li>
+        </ul>
+      </div>
+      <h2>Projects</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">DERIS – Flood Prediction &amp; Early Warning System</span>
+          <a class="item-period" style="color:#2563eb" href="https://github.com/adarsh3344kumar/DERIS">GitHub ↗</a>
+        </div>
+        <ul>
+          <li>IoT and ML project for processing sensor data and generating flood-risk alerts</li>
+          <li>Random Forest model, MQTT data flow, FastAPI backend, PostgreSQL, Flutter app</li>
+          <li>Python, Scikit-learn, FastAPI, MQTT, ESP32, PostgreSQL, Flutter</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">AI Appointment Booking Agent</span>
+          <a class="item-period" style="color:#2563eb" href="https://github.com/adarsh3344kumar/AI-Appointment-Booking-Agent">GitHub ↗</a>
+        </div>
+        <ul>
+          <li>AI-agent for appointment booking, rescheduling and cancellation via conversational workflow</li>
+          <li>Calendar and email integrations · TypeScript</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">NERO Headband – Full-Stack Demo</span>
+          <a class="item-period" style="color:#2563eb" href="https://github.com/adarsh3344kumar/NERO-HEADBAND-">GitHub ↗</a>
+        </div>
+        <ul>
+          <li>Web app demo with React frontend and Flask backend</li>
+          <li>Registration, login, waitlist, order and admin endpoints · React, Python, Flask, REST APIs</li>
+        </ul>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h2>Education</h2>
+          <div class="item">
+            <div class="item-title">B.Tech, Computer Software Engineering</div>
+            <div style="font-size:13.5px">Vivekanand Global University · Jaipur · 2025–2029 (Expected) · CGPA 7.5</div>
+          </div>
+          <div class="item" style="font-size:13.5px">Class XII: 61% · Class X: 73%</div>
+        </div>
+        <div>
+          <h2>Involvement</h2>
+          <ul>
+            <li><strong>Founder</strong> — EXO-HUMANOS</li>
+            <li>7× hackathon winner</li>
+            <li><strong>Student Volunteer</strong> — Google for Developers × AI House, AI Agent Builder Series</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Certifications</h2>
+      <ul class="cert" style="font-size:13.5px">
+        <li>Introduction to AI — Google, Coursera — <a href="https://coursera.org/verify/EHT3ZCV4KP7U">verify</a></li>
+        <li>GenAI for Everyone — Coursera — <a href="https://coursera.org/verify/CZAKE79HGA94">verify</a></li>
+        <li>Building Your First AI Agent with OpenAI — Coursera — <a href="https://coursera.org/verify/ATVL515NWTDJ">verify</a></li>
+        <li>Claude Code: Software Engineering with Generative AI Agents — Vanderbilt University, Coursera — <a href="https://coursera.org/verify/56S2C9WB3F8R">verify</a></li>
+        <li>Gen AI Apps: Transform Your Work — Google Cloud, Coursera — <a href="https://coursera.org/verify/9KWXDT8APTLV">verify</a></li>
+      </ul>
+
+      <h2>Skills &amp; Languages</h2>
+      <div class="skills-grid">
+        <div><strong>Languages:</strong> Python, Java, C, JavaScript, HTML5, CSS3</div>
+        <div><strong>ML &amp; Data:</strong> Scikit-learn, ML fundamentals, data analysis, SQL, Excel; TensorFlow &amp; PyTorch (beginner)</div>
+        <div><strong>Web &amp; Backend:</strong> React.js, Node.js, Express.js, FastAPI, Flask, REST APIs, Bootstrap</div>
+        <div><strong>Databases &amp; Tools:</strong> MongoDB, PostgreSQL, Git, GitHub, MQTT; cloud-computing fundamentals</div>
+        <div><strong>Spoken:</strong> Hindi (Fluent), English (Working proficiency), German (Learning)</div>
+      </div>
+    </div>
+  </body>
+</html>
